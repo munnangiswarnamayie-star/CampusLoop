@@ -48,14 +48,16 @@ The Supabase security advisor may report the informational finding that RLS is e
 ## Current data status
 
 - One fictional campus record exists: Northstar University (Demo).
-- The 12 domain tables are empty; no user, department, building, staff or incident demo records have been inserted yet.
+- The organization seed contains 8 fictional departments and 14 fictional buildings for Northstar University (Demo).
+- The remaining domain tables have no user profiles, staff members, reports, incidents or work orders yet.
+- The repeatable seed script is stored at `supabase/seed.sql` and uses campus-scoped upserts.
 
 ## Still to implement
 
 - Profile provisioning on Auth signup and trusted campus/role assignment
 - Role-aware, tenant-aware RLS policies and SQL authorization tests
 - Private Storage bucket and object policies scoped to campus and uploader/role
-- Seed departments, buildings and fictional staff/demo users
+- Seed fictional staff/demo users
 - Updated-at triggers and controlled status-transition/audit logic
 
 This document describes the deployed database foundation only; it does not claim the remaining items are implemented.
